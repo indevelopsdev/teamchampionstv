@@ -1,0 +1,33 @@
+/* Team Champions — Spacing, radius, shadow tokens */
+:root {
+  /* —— Spacing scale (4px base) —— */
+  --tc-space-1: 4px;
+  --tc-space-2: 8px;
+  --tc-space-3: 12px;
+  --tc-space-4: 16px;
+  --tc-space-5: 24px;
+  --tc-space-6: 32px;
+  --tc-space-7: 48px;
+  --tc-space-8: 64px;
+  --tc-space-9: 96px;       /* separación entre secciones */
+
+  /* —— Container —— */
+  --tc-maxw: 1160px;
+  --tc-gutter: 32px;
+
+  /* —— Radius —— */
+  --tc-radius-sm: 8px;
+  --tc-radius: 12px;        /* default */
+  --tc-radius-lg: 16px;
+  --tc-radius-xl: 20px;     /* paneles grandes */
+  --tc-radius-pill: 100px;  /* chips, botones, badges */
+
+  /* —— Borders —— */
+  --tc-border-w: 1px;
+
+  /* —— Shadows / glows —— */
+  --tc-shadow-card: 0 18px 40px rgba(8, 11, 22, .45);
+  --tc-glow-blue: 0 22px 50px rgba(45, 116, 255, .34);
+  --tc-glow-violet: 0 18px 40px rgba(124, 77, 255, .34);
+  --tc-glow-pink: 0 18px 40px rgba(255, 46, 124, .30);
+}

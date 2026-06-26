@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx playwright *)",
+      "mcp__claude_design__list_projects",
+      "mcp__claude_design__list_files",
+      "mcp__claude_design__read_file",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "/tmp",
+      "/private/tmp"
+    ]
+  }
+}

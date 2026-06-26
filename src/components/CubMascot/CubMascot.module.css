@@ -1,0 +1,53 @@
+.stage {
+  position: relative;
+  width: 340px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.halo {
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 42%, color-mix(in srgb, var(--tc-g1) 18%, transparent), transparent 62%);
+  filter: blur(6px);
+}
+
+.shadow {
+  position: absolute;
+  bottom: 24px;
+  width: 200px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(14, 21, 37, 0.14);
+  filter: blur(7px);
+}
+
+.canvas {
+  position: relative;
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  animation: bob 4.4s ease-in-out infinite;
+  transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .canvas {
+    animation: none;
+  }
+}

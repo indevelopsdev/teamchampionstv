@@ -1,0 +1,86 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--tc-font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: 11px;
+  cursor: pointer;
+  border: 0;
+  transition: 0.15s;
+  white-space: nowrap;
+}
+
+.sm {
+  font-size: 15px;
+  padding: 11px 18px;
+}
+
+.lg {
+  font-size: 17px;
+  padding: 15px 26px;
+}
+
+.yt {
+  background: var(--tc-youtube);
+  color: #fff;
+}
+
+.yt:hover {
+  filter: brightness(1.06);
+}
+
+.ytIcon {
+  width: 21px;
+  height: 15px;
+  background: #fff;
+  border-radius: 4px;
+  position: relative;
+  flex: none;
+}
+
+.ytIcon::after {
+  content: '';
+  position: absolute;
+  left: 7.5px;
+  top: 3.6px;
+  border-left: 7px solid var(--tc-youtube);
+  border-top: 3.9px solid transparent;
+  border-bottom: 3.9px solid transparent;
+}
+
+.tt {
+  background: var(--tc-ink);
+  color: #fff;
+}
+
+.tt:hover {
+  filter: brightness(1.15);
+}
+
+.ttIcon {
+  font-family: var(--tc-font-display);
+  font-weight: 900;
+  font-size: 17px;
+}
+
+.ghost {
+  background: var(--tc-paper-2);
+  color: var(--tc-ink);
+  border: 1px solid var(--tc-hairline);
+}
+
+.ghost:hover {
+  border-color: var(--tc-ink-faint);
+}
+
+.gradient {
+  background: var(--tc-grad);
+  color: #fff;
+}
+
+.gradient:hover {
+  filter: brightness(1.08);
+}

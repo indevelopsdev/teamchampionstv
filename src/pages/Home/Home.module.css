@@ -1,0 +1,183 @@
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(var(--tc-hairline) 1px, transparent 1.4px);
+  background-size: 26px 26px;
+  opacity: 0.5;
+  -webkit-mask-image: radial-gradient(120% 90% at 50% 28%, #000 35%, transparent 78%);
+  mask-image: radial-gradient(120% 90% at 50% 28%, #000 35%, transparent 78%);
+}
+
+.wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: color-mix(in srgb, var(--tc-paper) 86%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--tc-hairline);
+}
+
+.hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.navLink {
+  font-family: var(--tc-font-hud);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tc-ink-soft);
+  transition: 0.15s;
+}
+
+.navLink:hover {
+  color: var(--tc-ink);
+}
+
+@media (max-width: 720px) {
+  .navLink {
+    display: none;
+  }
+}
+
+.hero {
+  min-height: calc(100vh - 68px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 0 70px;
+}
+
+.kicker {
+  font-family: var(--tc-font-hud);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--tc-ink-faint);
+  margin: 0 0 30px;
+}
+
+.kickerAccent {
+  color: var(--tc-g2);
+}
+
+.word {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 0.84;
+  margin-top: 4px;
+}
+
+.wordTeam {
+  font-family: var(--tc-font-hud);
+  font-weight: 600;
+  font-size: clamp(15px, 3.6vw, 24px);
+  letter-spacing: 0.5em;
+  color: var(--tc-ink-soft);
+  padding-left: 0.5em;
+}
+
+.wordChampions {
+  font-family: var(--tc-font-display);
+  font-weight: 900;
+  font-size: clamp(54px, 12vw, 120px);
+  letter-spacing: -0.01em;
+  background: var(--tc-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-top: 0.12em;
+}
+
+.tag {
+  font-size: clamp(16px, 2.2vw, 21px);
+  color: var(--tc-ink-soft);
+  max-width: 560px;
+  margin: 22px auto 0;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+.handle {
+  font-family: var(--tc-font-body);
+  font-weight: 700;
+  font-size: clamp(18px, 2.4vw, 24px);
+  color: var(--tc-ink);
+  margin: 20px 0 0;
+  letter-spacing: 0.01em;
+}
+
+.handleAccent {
+  background: var(--tc-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cta {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 34px;
+}
+
+.scrollcue {
+  margin-top: 54px;
+  font-family: var(--tc-font-hud);
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--tc-ink-faint);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+}
+
+.scrollLine {
+  width: 1px;
+  height: 34px;
+  background: linear-gradient(var(--tc-ink-faint), transparent);
+}
+
+.footerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 40px 0;
+}
+
+.copy {
+  font-family: var(--tc-font-hud);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tc-ink-faint);
+}

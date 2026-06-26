@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 224" role="img" aria-label="Emblema Team Champions">
+  <defs>
+    <linearGradient id="tcCrestGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2D74FF"></stop>
+      <stop offset="0.5" stop-color="#7C4DFF"></stop>
+      <stop offset="1" stop-color="#FF2E7C"></stop>
+    </linearGradient>
+  </defs>
+  <polygon fill="#080B16" points="100,8 184,56 184,168 100,216 16,168 16,56"></polygon>
+  <polygon fill="#FFB323" points="100,50 105.9,65.9 122.8,66.6 109.5,77.1 114.1,93.4 100,84 85.9,93.4 90.5,77.1 77.2,66.6 94.1,65.9"></polygon>
+  <text fill="#EEF2FF" x="100" y="172" text-anchor="middle" font-family="&#39;Saira Condensed&#39;,sans-serif" font-weight="800" font-size="84" letter-spacing="-2">TC</text>
+  <polygon fill="none" stroke="url(#tcCrestGrad)" stroke-width="9" stroke-linejoin="round" points="100,8 184,56 184,168 100,216 16,168 16,56"></polygon>
+</svg>

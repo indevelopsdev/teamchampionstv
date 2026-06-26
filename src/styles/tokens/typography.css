@@ -1,0 +1,42 @@
+/* Team Champions — Typography tokens
+   3 familias: Saira Condensed (display/impacto), Chakra Petch (HUD/etiquetas),
+   Saira (cuerpo/lectura). */
+:root {
+  /* —— Families —— */
+  --tc-font-display: 'Saira Condensed', 'Arial Narrow', sans-serif;
+  --tc-font-hud: 'Chakra Petch', monospace;
+  --tc-font-body: 'Saira', system-ui, sans-serif;
+
+  /* —— Weights —— */
+  --tc-w-regular: 400;
+  --tc-w-medium: 500;
+  --tc-w-semibold: 600;
+  --tc-w-bold: 700;
+  --tc-w-heavy: 800;
+  --tc-w-black: 900;
+
+  /* —— Display scale (Saira Condensed, UPPERCASE) —— */
+  --tc-text-hero: clamp(64px, 14vw, 176px);  /* nombre / portada */
+  --tc-text-display: clamp(40px, 6vw, 96px); /* lemas grandes */
+  --tc-text-h1: clamp(34px, 5vw, 58px);
+  --tc-text-h2: clamp(28px, 4vw, 40px);
+  --tc-text-h3: 24px;
+
+  /* —— Body (Saira) —— */
+  --tc-text-lead: 17px;
+  --tc-text-body: 16px;
+  --tc-text-sm: 14px;
+
+  /* —— HUD label (Chakra Petch) —— */
+  --tc-text-label: 12px;
+  --tc-text-label-sm: 11px;
+
+  /* —— Letter-spacing —— */
+  --tc-track-tight: -0.02em;   /* display headings */
+  --tc-track-hud: 0.22em;      /* etiquetas HUD */
+  --tc-track-eyebrow: 0.34em;  /* eyebrows */
+
+  /* —— Line-height —— */
+  --tc-leading-tight: 0.92;    /* display */
+  --tc-leading-body: 1.55;     /* lectura */
+}

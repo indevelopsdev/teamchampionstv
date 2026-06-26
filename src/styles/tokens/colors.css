@@ -1,0 +1,166 @@
+/* Team Champions — Color tokens
+   Paleta "Eléctrica" (principal). El degradado de marca une los 3 primeros
+   y se ancla en el azul casi-negro Void, rematado con el oro de campeón. */
+:root {
+  /* —— Brand gradient stops —— */
+  --tc-volt-blue: #2D74FF;     /* primario  */
+  --tc-arena-violet: #7C4DFF;  /* puente    */
+  --tc-strike-pink: #FF2E7C;   /* secundario */
+
+  /* aliases cortos (usados en gradientes/SVG) */
+  --tc-g1: var(--tc-volt-blue);
+  --tc-g2: var(--tc-arena-violet);
+  --tc-g3: var(--tc-strike-pink);
+
+  /* —— Accent —— */
+  --tc-gold: #FFB323;          /* Champion Gold — la estrella */
+  --tc-mint: #1FE0A4;          /* Live Mint — en vivo / éxito */
+
+  /* —— Neutrals / surfaces —— */
+  --tc-void: #080B16;          /* fondo base */
+  --tc-arena: #121A30;         /* superficie */
+  --tc-arena-2: #0D1322;       /* superficie 2 (cards) */
+  --tc-line: #26314F;          /* borde */
+  --tc-line-soft: #1B2440;     /* borde sutil */
+
+  /* —— Text —— */
+  --tc-frost: #EEF2FF;         /* texto / KO */
+  --tc-muted: #94A1C2;         /* texto secundario */
+  --tc-muted-2: #67739A;       /* texto terciario / meta */
+
+  /* —— Brand gradient —— */
+  --tc-grad: linear-gradient(118deg, var(--tc-g1) 0%, var(--tc-g2) 48%, var(--tc-g3) 100%);
+  --tc-grad-soft: linear-gradient(118deg, rgba(45,116,255,.18), rgba(255,46,124,.18));
+
+  /* —— Semantic aliases —— */
+  --tc-bg: var(--tc-void);
+  --tc-surface: var(--tc-arena);
+  --tc-surface-card: var(--tc-arena-2);
+  --tc-border: var(--tc-line-soft);
+  --tc-border-strong: var(--tc-line);
+  --tc-text: var(--tc-frost);
+  --tc-text-muted: var(--tc-muted);
+  --tc-primary: var(--tc-volt-blue);
+  --tc-accent: var(--tc-gold);
+  --tc-success: var(--tc-mint);
+  --tc-live: var(--tc-strike-pink);
+  --tc-on-grad: #ffffff;       /* texto sobre el degradado */
+
+  /* —— Paper / light surface (sitio Cub) —— */
+  --tc-ink: #0E1525;
+  --tc-ink-soft: #5B6680;
+  --tc-ink-faint: #97A0B5;
+  --tc-paper: #FFFFFF;
+  --tc-paper-2: #F4F6FB;
+  --tc-hairline: #E6E9F2;
+  --tc-youtube: #FF0033;
+}
+
+/* ============================================================
+   PALETAS ALTERNATIVAS
+   Cambia el tema con  <html data-tc-theme="rojos">  (o clasica/verde/azules).
+   Sin atributo = paleta Eléctrica (la :root de arriba).
+   ============================================================ */
+
+/* —— Clásica · Pokémon (amarillo · azul entrenador · rojo) —— */
+[data-tc-theme="clasica"] {
+  --tc-volt-blue: #2E7CDC;
+  --tc-arena-violet: #FFCB05;
+  --tc-strike-pink: #EE2B3B;
+  --tc-gold: #FFCB05;
+  --tc-void: #081026;
+  --tc-arena: #13224A;
+  --tc-arena-2: #0C1736;
+  --tc-line: #27407A;
+  --tc-line-soft: #1A2B59;
+  --tc-frost: #F2F5FF;
+  --tc-muted: #9DB0DA;
+  --tc-muted-2: #6E80B0;
+  --tc-grad: linear-gradient(90deg, #FFCB05 0%, #FFCB05 27%, #2E7CDC 41%, #2E7CDC 59%, #EE2B3B 73%, #EE2B3B 100%);
+}
+
+/* —— Rojos · fuego (rojo · ember · flare) —— */
+[data-tc-theme="rojos"] {
+  --tc-volt-blue: #FF1F4B;
+  --tc-arena-violet: #FF4D2E;
+  --tc-strike-pink: #FF8A1F;
+  --tc-gold: #FFB323;
+  --tc-void: #140710;
+  --tc-arena: #2A1019;
+  --tc-arena-2: #1B0A11;
+  --tc-line: #4A2230;
+  --tc-line-soft: #2E1620;
+  --tc-frost: #FFF1F0;
+  --tc-muted: #D7A1AE;
+  --tc-muted-2: #9E7079;
+  --tc-grad: linear-gradient(118deg, #FF1F4B 0%, #FF4D2E 48%, #FF8A1F 100%);
+}
+
+/* —— Verde · venom (lima · esmeralda · teal) —— */
+[data-tc-theme="verde"] {
+  --tc-volt-blue: #1FE08C;
+  --tc-arena-violet: #B6FF2E;
+  --tc-strike-pink: #00C2C2;
+  --tc-gold: #FFB323;
+  --tc-void: #06140F;
+  --tc-arena: #0E2018;
+  --tc-arena-2: #091A13;
+  --tc-line: #1E4434;
+  --tc-line-soft: #133024;
+  --tc-frost: #ECFFF4;
+  --tc-muted: #8FCBAE;
+  --tc-muted-2: #5E8F76;
+  --tc-grad: linear-gradient(118deg, #B6FF2E 0%, #1FE08C 48%, #00C2C2 100%);
+}
+
+/* —— Azules · electro —— */
+[data-tc-theme="azules"] {
+  --tc-volt-blue: #1E4FFF;
+  --tc-arena-violet: #2BA8FF;
+  --tc-strike-pink: #36E6FF;
+  --tc-gold: #FFB323;
+  --tc-void: #05091A;
+  --tc-arena: #0F1B3C;
+  --tc-arena-2: #0A1430;
+  --tc-line: #243A6E;
+  --tc-line-soft: #16244A;
+  --tc-frost: #EAF2FF;
+  --tc-muted: #93A6D8;
+  --tc-muted-2: #5C6E9E;
+  --tc-grad: linear-gradient(118deg, #1E4FFF 0%, #2BA8FF 48%, #36E6FF 100%);
+}
+
+/* —— Fusión · eléctrico → fuego (5 stops) —— */
+[data-tc-theme="fusion"] {
+  --tc-volt-blue: #2D74FF;
+  --tc-arena-violet: #9A3CFF;
+  --tc-strike-pink: #FF3A2E;
+  --tc-gold: #FFB323;
+  --tc-void: #0C0816;
+  --tc-arena: #1B1330;
+  --tc-arena-2: #130C22;
+  --tc-line: #3A2456;
+  --tc-line-soft: #241638;
+  --tc-frost: #F6F0FF;
+  --tc-muted: #B3A4CC;
+  --tc-muted-2: #7C6E96;
+  --tc-grad: linear-gradient(118deg, #2D74FF 0%, #7C4DFF 28%, #FF2E7C 54%, #FF1F4B 76%, #FF6A1F 100%);
+}
+
+/* —— Mono · cromo con acento oro —— */
+[data-tc-theme="mono"] {
+  --tc-volt-blue: #AEB6C8;
+  --tc-arena-violet: #EEF1F8;
+  --tc-strike-pink: #AEB6C8;
+  --tc-gold: #FFC23D;
+  --tc-void: #0B0C0F;
+  --tc-arena: #16181E;
+  --tc-arena-2: #101216;
+  --tc-line: #2A2E38;
+  --tc-line-soft: #1C1F27;
+  --tc-frost: #EEF1F8;
+  --tc-muted: #9AA1B0;
+  --tc-muted-2: #6C7689;
+  --tc-grad: linear-gradient(118deg, #AEB6C8 0%, #EEF1F8 50%, #AEB6C8 100%);
+  --tc-on-grad: #14161c;
+}
